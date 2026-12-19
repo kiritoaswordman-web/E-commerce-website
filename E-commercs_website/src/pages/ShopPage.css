@@ -1,0 +1,253 @@
+.shop_page {
+  min-height: calc(100vh - 140px);
+}
+
+.deals_banner {
+  background-size: cover;
+  background-position: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.deals_banner_inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 44px 32px;
+}
+
+.deals_pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: rgba(230, 30, 140, 0.22);
+  border: 1px solid rgba(230, 30, 140, 0.5);
+  color: #ffb8df;
+  font-size: 12.5px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.deals_banner_inner h1 {
+  font-size: clamp(26px, 3.4vw, 40px);
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.deals_banner_inner p {
+  color: #d6daea;
+  font-size: 15px;
+}
+
+.shop_layout {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Filters Sidebar */
+.filters_sidebar {
+  background: #141829;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 20px;
+  position: sticky;
+  top: 84px;
+}
+
+.filters_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.filters_title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+}
+
+.filters_title h2 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.clear_filters_btn {
+  background: none;
+  border: none;
+  color: #ff4fb0;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.clear_filters_btn:hover {
+  text-decoration: underline;
+}
+
+.filter_group {
+  margin-bottom: 22px;
+}
+
+.filter_group:last-child {
+  margin-bottom: 0;
+}
+
+.filter_group h3 {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #e6e9f5;
+  margin-bottom: 12px;
+}
+
+.checkbox_list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.filter_checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #b4bcce;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.filter_checkbox:hover {
+  color: #ffffff;
+}
+
+.filter_checkbox input[type="checkbox"] {
+  accent-color: #e61e8c;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.price_slider {
+  width: 100%;
+  accent-color: #e61e8c;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.price_bounds {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  color: #9ba3b9;
+}
+
+.price_current {
+  color: #ff4fb0;
+  font-weight: 700;
+}
+
+/* Results Area */
+.shop_results_bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.shop_results_bar h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.results_count {
+  font-size: 15px;
+  font-weight: 500;
+  color: #8f97af;
+}
+
+.sort_control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #a9b1c6;
+}
+
+.sort_control select {
+  background: #141829;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13.5px;
+  font-family: inherit;
+  outline: none;
+  cursor: pointer;
+}
+
+.sort_control select:focus {
+  border-color: #e61e8c;
+}
+
+.shop_grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.empty_results {
+  background: #141829;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 64px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #9ba3b9;
+}
+
+.empty_results h3 {
+  color: #ffffff;
+  font-size: 19px;
+}
+
+@media (max-width: 1200px) {
+  .shop_grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .shop_layout {
+    grid-template-columns: 1fr;
+    padding: 24px 18px;
+  }
+
+  .filters_sidebar {
+    position: static;
+  }
+
+  .shop_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .shop_grid {
+    grid-template-columns: 1fr;
+  }
+}

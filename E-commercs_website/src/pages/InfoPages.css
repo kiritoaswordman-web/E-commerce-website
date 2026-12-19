@@ -1,0 +1,273 @@
+.info_page {
+  min-height: calc(100vh - 140px);
+}
+
+.info_container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 40px 32px 0;
+}
+
+.info_header {
+  max-width: 680px;
+  margin-bottom: 36px;
+}
+
+.info_badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(230, 30, 140, 0.16);
+  border: 1px solid rgba(230, 30, 140, 0.4);
+  color: #ff82c7;
+  font-size: 12.5px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.info_header h1 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.info_header p {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: #a6aec4;
+}
+
+.info_card {
+  background: #141829;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 24px;
+}
+
+/* About */
+.about_stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stat_card {
+  background: linear-gradient(180deg, #171c32 0%, #111424 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.stat_card strong {
+  display: block;
+  font-size: 30px;
+  font-weight: 800;
+  color: #ff4fb0;
+  margin-bottom: 4px;
+}
+
+.stat_card span {
+  font-size: 13.5px;
+  color: #a9b1c6;
+}
+
+.values_grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 36px;
+}
+
+.value_card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.value_icon_box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(230, 30, 140, 0.14);
+  border: 1px solid rgba(230, 30, 140, 0.3);
+  color: #ff4fb0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.value_card h3 {
+  font-size: 17px;
+  color: #ffffff;
+}
+
+.value_card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #9ba3b9;
+}
+
+.about_cta_banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 32px;
+  border-radius: 18px;
+  background: linear-gradient(
+    110deg,
+    rgba(230, 30, 140, 0.22),
+    rgba(139, 92, 246, 0.2)
+  );
+  border: 1px solid rgba(230, 30, 140, 0.35);
+}
+
+.about_cta_banner h2 {
+  font-size: 22px;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.about_cta_banner p {
+  font-size: 14.5px;
+  color: #d6daea;
+}
+
+/* Contact */
+.contact_grid {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.contact_cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact_info_card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact_info_card h3 {
+  font-size: 15.5px;
+  color: #ffffff;
+  margin-bottom: 2px;
+}
+
+.contact_info_card p {
+  font-size: 14px;
+  color: #9ba3b9;
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact_form h2 {
+  font-size: 20px;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.contact_form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #dce0f0;
+}
+
+.contact_form input,
+.contact_form textarea {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #0d101c;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  color: #ffffff;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  resize: vertical;
+}
+
+.contact_form input:focus,
+.contact_form textarea:focus {
+  border-color: #e61e8c;
+}
+
+.contact_submit {
+  align-self: flex-start;
+}
+
+.contact_success_note {
+  font-size: 13.5px;
+  color: #22c55e;
+  font-weight: 600;
+}
+
+/* Wishlist */
+.wishlist_grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.empty_wishlist {
+  padding: 64px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #ff4fb0;
+}
+
+.empty_wishlist h3 {
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.empty_wishlist p {
+  color: #9ba3b9;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 960px) {
+  .about_stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact_grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wishlist_grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .info_container {
+    padding: 24px 16px 0;
+  }
+
+  .values_grid,
+  .wishlist_grid {
+    grid-template-columns: 1fr;
+  }
+}

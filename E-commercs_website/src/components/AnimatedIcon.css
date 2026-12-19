@@ -1,0 +1,206 @@
+.anim-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  will-change: transform;
+}
+
+/* Continuous gentle animations */
+.anim-float {
+  animation: skFloat 3s ease-in-out infinite;
+}
+
+.anim-cart-bounce {
+  animation: skCartBounce 2.6s ease-in-out infinite;
+}
+
+.anim-truck-drive {
+  animation: skTruckDrive 2.8s ease-in-out infinite;
+}
+
+.anim-spin-return {
+  animation: skSpinReturn 4.5s ease-in-out infinite;
+}
+
+.anim-shield-pulse {
+  animation: skShieldPulse 2.4s ease-in-out infinite;
+}
+
+.anim-headset-wiggle {
+  animation: skWiggle 2.8s ease-in-out infinite;
+}
+
+.anim-arrow-slide {
+  animation: skArrowSlide 1.5s ease-in-out infinite;
+}
+
+.anim-sparkle {
+  animation: skSparkle 2.5s ease-in-out infinite;
+}
+
+.anim-heart-pop {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.anim-heart-pop:hover {
+  transform: scale(1.2);
+}
+
+.anim-heart-pop.is-active {
+  animation: skHeartPop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.anim-check-pop {
+  animation: skCheckPop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.anim-hover-tilt {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+*:hover > .anim-hover-tilt,
+.anim-hover-tilt:hover {
+  transform: translateY(-3px) scale(1.12) rotate(-6deg);
+}
+
+@keyframes skFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes skCartBounce {
+  0%,
+  100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  25% {
+    transform: translateX(2px) rotate(-6deg);
+  }
+  50% {
+    transform: translateX(-1px) translateY(-2px) rotate(4deg);
+  }
+  75% {
+    transform: translateX(1px) rotate(-2deg);
+  }
+}
+
+@keyframes skTruckDrive {
+  0%,
+  100% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(3px) translateY(-1px);
+  }
+  50% {
+    transform: translateX(5px) translateY(0.5px);
+  }
+  75% {
+    transform: translateX(2px) translateY(-1px);
+  }
+}
+
+@keyframes skSpinReturn {
+  0%,
+  70%,
+  100% {
+    transform: rotate(0deg);
+  }
+  85% {
+    transform: rotate(-180deg);
+  }
+  95% {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes skShieldPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 0 rgba(255, 0, 212, 0));
+  }
+  50% {
+    transform: scale(1.09);
+    filter: drop-shadow(0 0 10px rgba(255, 0, 212, 0.55));
+  }
+}
+
+@keyframes skWiggle {
+  0%,
+  65%,
+  100% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
+  85% {
+    transform: rotate(10deg);
+  }
+  92% {
+    transform: rotate(-5deg);
+  }
+}
+
+@keyframes skArrowSlide {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes skSparkle {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    filter: drop-shadow(0 0 4px rgba(255, 0, 212, 0.4));
+  }
+  50% {
+    transform: scale(1.16) rotate(12deg);
+    filter: drop-shadow(0 0 10px rgba(255, 25, 223, 0.85));
+  }
+}
+
+@keyframes skHeartPop {
+  0% {
+    transform: scale(0.8);
+  }
+  45% {
+    transform: scale(1.38);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes skCheckPop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  65% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-icon {
+    animation: none !important;
+    transition: none !important;
+  }
+}
