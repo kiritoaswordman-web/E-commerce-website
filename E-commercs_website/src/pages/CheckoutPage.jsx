@@ -136,7 +136,7 @@ function CheckoutPage() {
         </div>
 
         <div className="checkout_layout">
-          {/* Left Panel: Renders different content depending on active "step" (1, 2, or 3) */}
+          {/* Left Panel: Renders different content depending on active "step" (1, 2, or 3) to check is working or not */}
           <section className="checkout_panel">
             {step === 1 && (
               <div>
